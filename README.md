@@ -1,5 +1,7 @@
 # DSA homework
 
+- [Homework 8](hw08/hw08.ipynb): all eight visualization tasks using Matplotlib, Seaborn, and Plotly, with saved charts, numerical checks, and manager-facing conclusions. Run all cells from `hw08` with the accompanying `orders.csv`. Open `hw08/shymkent_delivery.html` in a browser for the interactive delivery chart.
+
 - [Homework 6](hw06/hw06.ipynb): cleaning orders in Pandas and examining revenue and delivery times. Run all cells with the accompanying CSV to reproduce the saved results.
 
 - [Homework 5](hw05/hw05.ipynb): first look at `orders.csv` in Pandas (Series, DataFrame, loc/iloc, filters). Run all cells with pandas installed; the notebook reads `orders.csv` beside it and includes saved results and manager-facing conclusions. [Lesson 5 explained](hw05/L05_pandas_explained.pptx) is a slide deck walking through the lesson.
