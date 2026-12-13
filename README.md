@@ -1,5 +1,7 @@
 # DSA homework
 
+- [Homework 9](hw09/hw09.ipynb) covers daily revenue, cancellation risk, and binomial simulations. To reproduce the saved results, place the course-provided `orders.csv` beside the notebook and run all cells.
+
 - [Homework 8](hw08/hw08.ipynb): all eight visualization tasks using Matplotlib, Seaborn, and Plotly, with saved charts, numerical checks, and manager-facing conclusions. Run all cells from `hw08` with the accompanying `orders.csv`. Open `hw08/shymkent_delivery.html` in a browser for the interactive delivery chart.
 
 - [Homework 6](hw06/hw06.ipynb): cleaning orders in Pandas and examining revenue and delivery times. Run all cells with the accompanying CSV to reproduce the saved results.
