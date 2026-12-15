@@ -1,5 +1,7 @@
 # DSA homework
 
+- [Homework 10](hw10/hw10.ipynb): sampling, the central limit theorem and confidence intervals: intervals for average order value and cancellation rate by city, sample size, a coverage simulation, bootstrap intervals for medians and revenue change, and survivorship bias in a delivery survey. Each answer ends with a four-part conclusion for the manager. Run all cells from `hw10` with `orders.csv` beside the notebook (the dataset is not committed).
+
 - [Homework 9](hw09/hw09.ipynb) covers daily revenue, cancellation risk, and binomial simulations. To reproduce the saved results, place the course-provided `orders.csv` beside the notebook and run all cells.
 
 - [Homework 8](hw08/hw08.ipynb): all eight visualization tasks using Matplotlib, Seaborn, and Plotly, with saved charts, numerical checks, and manager-facing conclusions. Run all cells from `hw08` with the accompanying `orders.csv`. Open `hw08/shymkent_delivery.html` in a browser for the interactive delivery chart.
