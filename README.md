@@ -1,5 +1,7 @@
 # DSA homework
 
+- [Homework 11](hw11/hw11.ipynb): hypothesis testing, p-value, Welch's t-test, permutation tests, proportion z-test, and Cohen's d: average order value, Shymkent vs other cities cancellations and daily revenue, AI code critique, delivery time vs average order value, statistical vs practical significance, and a permutation test for median order value compared with HW10 bootstrap. Every test starts with a four-part hypothesis (H0/H1) and ends with a four-part conclusion for the manager. Run all cells from `hw11` with `orders.csv` beside the notebook (the dataset is not committed).
+
 - [Homework 10](hw10/hw10.ipynb): sampling, the central limit theorem and confidence intervals: intervals for average order value and cancellation rate by city, sample size, a coverage simulation, bootstrap intervals for medians and revenue change, and survivorship bias in a delivery survey. Each answer ends with a four-part conclusion for the manager. Run all cells from `hw10` with `orders.csv` beside the notebook (the dataset is not committed).
 
 - [Homework 9](hw09/hw09.ipynb) covers daily revenue, cancellation risk, and binomial simulations. To reproduce the saved results, place the course-provided `orders.csv` beside the notebook and run all cells.
